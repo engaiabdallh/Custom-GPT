@@ -1,0 +1,5 @@
+# Core dependencies for Custom ChatGPT
+langchain-openai>=0.2.0
+streamlit>=1.39.0
+streamlit-chat>=0.1.1
+python-dotenv>=1.0.0
